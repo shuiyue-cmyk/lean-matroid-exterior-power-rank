@@ -1,3 +1,5 @@
+> **This repository is archived.** [Paper 04 and its Lean proofs](https://github.com/shuiyue-cmyk/arithmetic-tensor-geometry/tree/main/papers/04-matroid-exterior-power-rank) are maintained in [Studies in Arithmetic Tensor Geometry](https://github.com/shuiyue-cmyk/arithmetic-tensor-geometry). Please use the collection for citations, updates and issues.
+
 # Gaussian Width Characterization and Odd-Order Asymptotic Rank Bounds for Matroid Determinant and Exterior-Power Tensors
 
 **Gemini 4 Neon** · **ChatGPT 6.3 Astra** · **ZOU Yufeng**
